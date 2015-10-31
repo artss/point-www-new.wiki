@@ -24,7 +24,7 @@ cd ..
 Вытягиваем вебню из гита:
 
 ```sh
-git clone git@dev.point.im:point/core
+git clone git@github.com:artss/point-www-new
 ```
 
 Прописываем ей в settings_local.py пути к ядру и логу:
